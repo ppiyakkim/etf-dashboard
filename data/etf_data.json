@@ -1,6 +1,6 @@
 {
   "as_of": "2026-12-08",
-  "generated_at": "2026-12-08T02:56:38.961970Z",
+  "generated_at": "2026-12-08T07:04:23.480844Z",
   "sample": false,
   "groups": [
     {
@@ -95845,13 +95845,13 @@
               "ticker": "6861.T",
               "name": "Keyence Corp",
               "weight": 8.68,
-              "chg": -0.36
+              "chg": 0.0
             },
             {
               "ticker": "6954.T",
               "name": "Fanuc Corp",
               "weight": 8.54,
-              "chg": 1.4
+              "chg": 2.99
             },
             {
               "ticker": "ABBN.SW",
@@ -95869,19 +95869,19 @@
               "ticker": "6273.T",
               "name": "SMC Corp",
               "weight": 4.59,
-              "chg": 2.38
+              "chg": 4.46
             },
             {
               "ticker": "300124.SZ",
               "name": "Shenzhen Inovance Technology Co Ltd Class A",
               "weight": 3.14,
-              "chg": 0.54
+              "chg": 1.41
             },
             {
               "ticker": "6383.T",
               "name": "Daifuku Co Ltd",
               "weight": 3.03,
-              "chg": 0.02
+              "chg": 2.78
             },
             {
               "ticker": "TSLA",
@@ -95893,7 +95893,7 @@
               "ticker": "277810.KQ",
               "name": "Rainbow Robotics Ordinary Shares",
               "weight": 2.44,
-              "chg": -3.09
+              "chg": 0.39
             }
           ]
         },
@@ -98865,13 +98865,13 @@
               "ticker": "8001.T",
               "name": "ITOCHU Corp",
               "weight": 3.2,
-              "chg": -1.95
+              "chg": -1.89
             },
             {
               "ticker": "PDN.AX",
               "name": "Paladin Energy Ltd",
               "weight": 2.86,
-              "chg": -0.5
+              "chg": 0.29
             },
             {
               "ticker": "ARE.TO",
@@ -101843,13 +101843,13 @@
               "ticker": "002371.SZ",
               "name": "NAURA Technology Group Co Ltd Class A",
               "weight": 4.5,
-              "chg": 0.72
+              "chg": 0.92
             },
             {
               "ticker": "300014.SZ",
               "name": "EVE Energy Co Ltd Class A",
               "weight": 4.45,
-              "chg": 0.52
+              "chg": 0.71
             },
             {
               "ticker": "006400.KQ",
@@ -101861,13 +101861,13 @@
               "ticker": "603799.SS",
               "name": "Zhejiang Huayou Cobalt Co Ltd Class A",
               "weight": 3.93,
-              "chg": 3.0
+              "chg": 3.69
             },
             {
               "ticker": "6762.T",
               "name": "TDK Corp",
               "weight": 3.8,
-              "chg": 1.2
+              "chg": 2.32
             },
             {
               "ticker": "01211",
@@ -104839,7 +104839,7 @@
               "ticker": "600900.SS",
               "name": "China Yangtze Power Co Ltd Class A",
               "weight": 6.26,
-              "chg": -1.54
+              "chg": -1.96
             },
             {
               "ticker": "BE",
@@ -104851,7 +104851,7 @@
               "ticker": "AXIA3.SA",
               "name": "Axia Energia",
               "weight": 4.5,
-              "chg": -0.52
+              "chg": -1.78
             },
             {
               "ticker": "ORA",
@@ -104863,7 +104863,7 @@
               "ticker": "9502.T",
               "name": "Chubu Electric Power Co Inc",
               "weight": 2.87,
-              "chg": -0.06
+              "chg": 0.14
             },
             {
               "ticker": "VWS.CO",
@@ -104875,7 +104875,7 @@
               "ticker": "EQTL3.SA",
               "name": "Equatorial SA",
               "weight": 2.48,
-              "chg": -1.4
+              "chg": -1.56
             }
           ]
         },
@@ -153370,7 +153370,7 @@
               "ticker": "2330.TW",
               "name": "Taiwan Semiconductor Manufacturing Co Ltd",
               "weight": 1.51,
-              "chg": 0.47
+              "chg": -0.47
             },
             {
               "ticker": "GOOGL",
@@ -156342,7 +156342,7 @@
               "ticker": "2330.TW",
               "name": "Taiwan Semiconductor Manufacturing Co Ltd",
               "weight": 4.02,
-              "chg": 0.47
+              "chg": -0.47
             },
             {
               "ticker": "005930.KQ",
@@ -156378,7 +156378,7 @@
               "ticker": "0700.HK",
               "name": "Tencent Holdings Ltd",
               "weight": 0.71,
-              "chg": 2.71
+              "chg": 3.3
             },
             {
               "ticker": "NOVN.SW",
@@ -159338,7 +159338,7 @@
               "ticker": "2330.TW",
               "name": "Taiwan Semiconductor Manufacturing Co Ltd",
               "weight": 4.44,
-              "chg": 0.47
+              "chg": -0.47
             },
             {
               "ticker": "005930.KQ",
@@ -159374,7 +159374,7 @@
               "ticker": "0700.HK",
               "name": "Tencent Holdings Ltd",
               "weight": 0.78,
-              "chg": 2.71
+              "chg": 3.3
             },
             {
               "ticker": "NOVN.SW",
@@ -165330,25 +165330,25 @@
               "ticker": "2330.TW",
               "name": "Taiwan Semiconductor Manufacturing Co Ltd",
               "weight": 15.33,
-              "chg": 0.47
+              "chg": -0.47
             },
             {
               "ticker": "0700.HK",
               "name": "Tencent Holdings Ltd",
               "weight": 2.7,
-              "chg": 2.71
+              "chg": 3.3
             },
             {
               "ticker": "9988.HK",
               "name": "Alibaba Group Holding Ltd Ordinary Shares",
               "weight": 2.05,
-              "chg": 0.71
+              "chg": 1.71
             },
             {
               "ticker": "2454.TW",
               "name": "MediaTek Inc",
               "weight": 1.53,
-              "chg": 2.95
+              "chg": 1.34
             },
             {
               "ticker": "00939",
@@ -165360,19 +165360,19 @@
               "ticker": "2317.TW",
               "name": "Hon Hai Precision Industry Co Ltd",
               "weight": 0.8,
-              "chg": 1.17
+              "chg": 1.4
             },
             {
               "ticker": "HDFCBANK.NS",
               "name": "HDFC Bank Ltd",
               "weight": 0.74,
-              "chg": 0.8
+              "chg": 0.35
             },
             {
               "ticker": "RELIANCE.NS",
               "name": "Reliance Industries Ltd",
               "weight": 0.73,
-              "chg": -0.19
+              "chg": -0.37
             },
             {
               "ticker": "01398",
@@ -165384,7 +165384,7 @@
               "ticker": "ICICIBANK.NS",
               "name": "ICICI Bank Ltd",
               "weight": 0.69,
-              "chg": -0.65
+              "chg": 0.7
             }
           ]
         },
@@ -198298,13 +198298,13 @@
               "ticker": "0700.HK",
               "name": "Tencent Holdings Ltd",
               "weight": 12.69,
-              "chg": 2.71
+              "chg": 3.3
             },
             {
               "ticker": "9988.HK",
               "name": "Alibaba Group Holding Ltd Ordinary Shares",
               "weight": 8.92,
-              "chg": 0.71
+              "chg": 1.71
             },
             {
               "ticker": "00939",
@@ -198322,7 +198322,7 @@
               "ticker": "1810.HK",
               "name": "Xiaomi Corp Class B",
               "weight": 2.63,
-              "chg": 3.31
+              "chg": 3.22
             },
             {
               "ticker": "03988",
@@ -198334,7 +198334,7 @@
               "ticker": "3690.HK",
               "name": "Meituan Class B",
               "weight": 2.0,
-              "chg": 1.44
+              "chg": 2.57
             },
             {
               "ticker": "02318",
@@ -198352,7 +198352,7 @@
               "ticker": "9999.HK",
               "name": "NetEase Inc Ordinary Shares",
               "weight": 1.69,
-              "chg": 1.61
+              "chg": 1.92
             }
           ]
         },
@@ -201294,13 +201294,13 @@
               "ticker": "8306.T",
               "name": "Mitsubishi UFJ Financial Group Inc",
               "weight": 4.4,
-              "chg": 0.0
+              "chg": 0.9
             },
             {
               "ticker": "7203.T",
               "name": "Toyota Motor Corp",
               "weight": 4.11,
-              "chg": -1.98
+              "chg": -1.87
             },
             {
               "ticker": "6758.T",
@@ -201312,43 +201312,43 @@
               "ticker": "6501.T",
               "name": "Hitachi Ltd",
               "weight": 3.09,
-              "chg": -1.11
+              "chg": -1.7
             },
             {
               "ticker": "6098.T",
               "name": "Recruit Holdings Co Ltd",
               "weight": 2.89,
-              "chg": 2.0
+              "chg": 3.83
             },
             {
               "ticker": "8316.T",
               "name": "Sumitomo Mitsui Financial Group Inc",
               "weight": 2.84,
-              "chg": 0.52
+              "chg": 1.2
             },
             {
               "ticker": "6857.T",
               "name": "Advantest Corp",
               "weight": 2.62,
-              "chg": -0.9
+              "chg": 0.92
             },
             {
               "ticker": "8035.T",
               "name": "Tokyo Electron Ltd",
               "weight": 2.46,
-              "chg": 2.4
+              "chg": 5.37
             },
             {
               "ticker": "8411.T",
               "name": "Mizuho Financial Group Inc",
               "weight": 2.34,
-              "chg": 1.61
+              "chg": 2.53
             },
             {
               "ticker": "8058.T",
               "name": "Mitsubishi Corp",
               "weight": 2.06,
-              "chg": -1.39
+              "chg": -1.01
             }
           ]
         },
@@ -204320,7 +204320,7 @@
               "ticker": "068270.KS",
               "name": "Celltrion Inc",
               "weight": 1.7,
-              "chg": -0.69
+              "chg": 0.92
             },
             {
               "ticker": "055550.KQ",
@@ -207286,31 +207286,31 @@
               "ticker": "HDFCBANK.NS",
               "name": "HDFC Bank Ltd",
               "weight": 6.98,
-              "chg": 0.8
+              "chg": 0.35
             },
             {
               "ticker": "ICICIBANK.NS",
               "name": "ICICI Bank Ltd",
               "weight": 6.25,
-              "chg": -0.65
+              "chg": 0.7
             },
             {
               "ticker": "RELIANCE.NS",
               "name": "Reliance Industries Ltd",
               "weight": 5.57,
-              "chg": -0.19
+              "chg": -0.37
             },
             {
               "ticker": "BHARTIARTL.NS",
               "name": "Bharti Airtel Ltd",
               "weight": 4.22,
-              "chg": 0.29
+              "chg": -0.11
             },
             {
               "ticker": "INFY.NS",
               "name": "Infosys Ltd",
               "weight": 2.52,
-              "chg": 4.32
+              "chg": 2.64
             },
             {
               "ticker": "XTSLA",
@@ -207322,25 +207322,25 @@
               "ticker": "M&M.NS",
               "name": "Mahindra & Mahindra Ltd",
               "weight": 2.13,
-              "chg": -0.44
+              "chg": 1.25
             },
             {
               "ticker": "AXISBANK.BO",
               "name": "Axis Bank Ltd",
               "weight": 2.05,
-              "chg": 2.43
+              "chg": -0.23
             },
             {
               "ticker": "LT.NS",
               "name": "Larsen & Toubro Ltd",
               "weight": 1.98,
-              "chg": 0.96
+              "chg": 0.57
             },
             {
               "ticker": "KOTAKBANK.NS",
               "name": "Kotak Mahindra Bank Ltd",
               "weight": 1.96,
-              "chg": -1.42
+              "chg": -0.7
             }
           ]
         },
@@ -210282,43 +210282,43 @@
               "ticker": "2330.TW",
               "name": "Taiwan Semiconductor Manufacturing Co Ltd",
               "weight": 23.04,
-              "chg": 0.47
+              "chg": -0.47
             },
             {
               "ticker": "2454.TW",
               "name": "MediaTek Inc",
               "weight": 6.92,
-              "chg": 2.95
+              "chg": 1.34
             },
             {
               "ticker": "2317.TW",
               "name": "Hon Hai Precision Industry Co Ltd",
               "weight": 3.47,
-              "chg": 1.17
+              "chg": 1.4
             },
             {
               "ticker": "2308.TW",
               "name": "Delta Electronics Inc",
               "weight": 2.86,
-              "chg": -1.39
+              "chg": -0.46
             },
             {
               "ticker": "3711.TW",
               "name": "ASE Technology Holding Co Ltd",
               "weight": 2.82,
-              "chg": -0.55
+              "chg": -0.74
             },
             {
               "ticker": "1303.TW",
               "name": "Nan Ya Plastics Corp",
               "weight": 2.28,
-              "chg": 1.05
+              "chg": -1.48
             },
             {
               "ticker": "3017.TW",
               "name": "Asia Vital Components Co Ltd",
               "weight": 1.89,
-              "chg": 2.33
+              "chg": 1.75
             },
             {
               "ticker": "2881.TW",
@@ -210330,13 +210330,13 @@
               "ticker": "2383.TW",
               "name": "Elite Material Co Ltd",
               "weight": 1.78,
-              "chg": 2.24
+              "chg": -1.12
             },
             {
               "ticker": "2891.TW",
               "name": "CTBC Financial Holding Co Ltd",
               "weight": 1.77,
-              "chg": 0.0
+              "chg": 0.33
             }
           ]
         },
@@ -213278,61 +213278,61 @@
               "ticker": "CBA.AX",
               "name": "Commonwealth Bank of Australia",
               "weight": 14.0,
-              "chg": 0.72
+              "chg": 0.53
             },
             {
               "ticker": "BHP.AX",
               "name": "BHP Group Ltd",
               "weight": 13.91,
-              "chg": 0.86
+              "chg": 0.43
             },
             {
               "ticker": "WBC.AX",
               "name": "Westpac Banking Corp",
               "weight": 6.07,
-              "chg": 0.87
+              "chg": 0.95
             },
             {
               "ticker": "ANZ.AX",
               "name": "ANZ Group Holdings Ltd",
               "weight": 5.84,
-              "chg": 0.65
+              "chg": 0.55
             },
             {
               "ticker": "NAB.AX",
               "name": "National Australia Bank Ltd",
               "weight": 5.66,
-              "chg": 1.07
+              "chg": 1.28
             },
             {
               "ticker": "CSL.AX",
               "name": "CSL Ltd",
               "weight": 4.82,
-              "chg": -0.43
+              "chg": -0.8
             },
             {
               "ticker": "WES.AX",
               "name": "Wesfarmers Ltd",
               "weight": 4.39,
-              "chg": -1.17
+              "chg": -1.11
             },
             {
               "ticker": "MQG.AX",
               "name": "Macquarie Group Ltd",
               "weight": 4.28,
-              "chg": 0.11
+              "chg": -0.22
             },
             {
               "ticker": "WDS.AX",
               "name": "Woodside Energy Group Ltd",
               "weight": 2.95,
-              "chg": -0.7
+              "chg": -0.35
             },
             {
               "ticker": "GMG.AX",
               "name": "Goodman Group",
               "weight": 2.76,
-              "chg": -2.77
+              "chg": -1.53
             }
           ]
         },
@@ -216274,13 +216274,13 @@
               "ticker": "O39.SI",
               "name": "Oversea-Chinese Banking Corp Ltd",
               "weight": 23.95,
-              "chg": -0.61
+              "chg": -0.34
             },
             {
               "ticker": "D05.SI",
               "name": "DBS Group Holdings Ltd",
               "weight": 23.74,
-              "chg": -1.57
+              "chg": -1.23
             },
             {
               "ticker": "SE",
@@ -216292,25 +216292,25 @@
               "ticker": "S68.SI",
               "name": "Singapore Exchange Ltd",
               "weight": 5.03,
-              "chg": 1.56
+              "chg": 2.53
             },
             {
               "ticker": "Z74.SI",
               "name": "Singapore Telecommunications Ltd",
               "weight": 4.85,
-              "chg": 0.49
+              "chg": 0.73
             },
             {
               "ticker": "U11.SI",
               "name": "United Overseas Bank Ltd",
               "weight": 4.82,
-              "chg": -1.26
+              "chg": -1.37
             },
             {
               "ticker": "S63.SI",
               "name": "Singapore Technologies Engineering Ltd",
               "weight": 4.81,
-              "chg": 0.0
+              "chg": 1.12
             },
             {
               "ticker": "GRAB",
@@ -216322,13 +216322,13 @@
               "ticker": "BS6.SI",
               "name": "Yangzijiang Shipbuilding (Holdings) Ltd",
               "weight": 4.62,
-              "chg": 2.11
+              "chg": 2.58
             },
             {
               "ticker": "C6L.SI",
               "name": "Singapore Airlines Ltd",
               "weight": 4.61,
-              "chg": -0.47
+              "chg": -0.78
             }
           ]
         },
@@ -219276,7 +219276,7 @@
               "ticker": "EMAAR.AE",
               "name": "Emaar Properties PJSC",
               "weight": 10.98,
-              "chg": 0.0
+              "chg": 2.59
             },
             {
               "ticker": "ETISALAT.AB",
@@ -219288,7 +219288,7 @@
               "ticker": "EMIRATESNBD.AE",
               "name": "Emirates NBD PJSC",
               "weight": 8.98,
-              "chg": 0.0
+              "chg": 0.05
             },
             {
               "ticker": "ADCB.AB",
@@ -219306,7 +219306,7 @@
               "ticker": "DIB.AE",
               "name": "Dubai Islamic Bank PJSC",
               "weight": 4.17,
-              "chg": 0.0
+              "chg": 3.0
             },
             {
               "ticker": "ALDAR.AB",
@@ -219324,7 +219324,7 @@
               "ticker": "DEWA.AE",
               "name": "Dubai Electricity & Water Authority PJSC",
               "weight": 2.61,
-              "chg": 0.0
+              "chg": 0.34
             }
           ]
         }
