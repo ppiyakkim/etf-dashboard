@@ -1,6 +1,6 @@
 {
-  "as_of": "2027-01-01",
-  "generated_at": "2027-01-01T20:49:47.969417Z",
+  "as_of": "2027-01-02",
+  "generated_at": "2027-01-02T01:57:10.231752Z",
   "sample": false,
   "groups": [
     {
@@ -186988,31 +186988,31 @@
               "ticker": "TEVA.TA",
               "name": "Teva Pharmaceutical Industries Ltd",
               "weight": 12.51,
-              "chg": -0.61
+              "chg": 0.0
             },
             {
               "ticker": "LUMI.TA",
               "name": "Bank Leumi Le-Israel BM",
               "weight": 8.79,
-              "chg": 2.34
+              "chg": -0.24
             },
             {
               "ticker": "POLI.TA",
               "name": "Bank Hapoalim BM",
               "weight": 7.68,
-              "chg": 3.45
+              "chg": 0.05
             },
             {
               "ticker": "ESLT.TA",
               "name": "Elbit Systems Ltd",
               "weight": 5.37,
-              "chg": -2.5
+              "chg": -0.07
             },
             {
               "ticker": "TSEM.TA",
               "name": "Tower Semiconductor Ltd",
               "weight": 4.1,
-              "chg": -1.02
+              "chg": -2.33
             },
             {
               "ticker": "CHKP",
@@ -187024,13 +187024,13 @@
               "ticker": "PHOE.TA",
               "name": "Phoenix Financial Ltd",
               "weight": 3.12,
-              "chg": -1.27
+              "chg": -3.45
             },
             {
               "ticker": "DSCT.TA",
               "name": "Israel Discount Bank Ltd Class A",
               "weight": 2.97,
-              "chg": 1.39
+              "chg": -0.74
             },
             {
               "ticker": "NVMI",
@@ -187042,7 +187042,7 @@
               "ticker": "MZTF.TA",
               "name": "Mizrahi Tefahot Bank Ltd",
               "weight": 2.64,
-              "chg": 2.95
+              "chg": -1.52
             }
           ]
         },
